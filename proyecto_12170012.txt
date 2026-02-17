@@ -1,0 +1,42 @@
+PROYECTO FINAL
+1.	Análisis del problema:
+La empresa de seguros TK-U enfrenta dificultades en la entrega de cotizaciones a clientes potenciales, ya que actualmente este proceso se realiza de forma manual. Esto genera pérdida de tiempo, retrasos en la entrega y afecta la eficiencia, lo que ha provocado la pérdida de clientes. 
+Con el programa actual, es necesario considerar los siguientes criterios para ajustar el valor del plan base y así proporcionar a los clientes una cotización precisa, acorde a sus necesidades:
+	•	El costo varía según la edad del asegurado.
+	•	Estado civil del asegurado
+	•	En caso de estar casado(a), se debe considerar la edad del cónyuge para aplicar el porcentaje adicional correspondiente al plan base.
+	•	Cantidad de hijos/hijas.
+2.	Algoritmo:
+	1.	Definir precio base del seguro
+	2.	Ingresar nombre del asegurado
+	3.	Solicitar información al asegurado:
+	•	Edad del asegurado
+	•	Estado civil, debe ser casado o soltero.
+	•	Si es casado: solicitar edad del cónyuge
+	•	Cantidad de hijos/hijas
+	4.	Verificar edad del asegurado.
+	•	Si es menor de 18 años mostrar mensaje: “No es posible cotizar el seguro. El asegurado debe ser mayor de edad”
+	•	Finalizar
+	•	Si es mayor o igual, continuar
+	5.	Iniciar variable de recargo_total = 0
+	6.	Evaluar la edad del asegurado:
+	•	Si tiene entre 18 y 24 años aplicar recargo de 10% del precio base.
+	•	Si tiene entre 25 y 49 años aplicar recargo de 20% del precio base.
+	•	Si tiene 50 años o más aplicar recargo del 30% del precio base.
+	7.	Sumar el recargo a la variable recargo_total
+	8.	Si el estado civil es casado.
+	•	Verificar que el cónyuge sea mayor a 18 años.
+	•	Evaluar edad del cónyuge:
+	•	18-24 años 10% del precio base
+	•	25-40 años 20% del precio base
+	•	50 años o más 30% del precio base
+	9.	Calcular el recargo correspondiente
+	10.	Sumar valor a la variable recargo_total.
+	11.	Si la cantidad de hijos es mayor que 0:
+	•	Calcular recargo por hijos: variable hijos_recargo * 20% del precio base.
+	12.	Sumar este valor a la variable recargo_total
+	13.	Calcular el precio final: variable precio_final= precio_base + recargo_total.
+	14.	Mostrar al usuario el mensaje:
+	•	“Para el asegurado +nombre”
+	•	“El recargo total será de: +recargo_total”
+	•	“El precio será de: precio_final”
